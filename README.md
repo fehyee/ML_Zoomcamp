@@ -2,10 +2,6 @@
 
 This repository documents my learning journey in Machine Learning
 
-## Structure
-
-- **Week 1/**
-
 ## Contents
 
 - Data exploration and preprocessing
